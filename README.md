@@ -1,72 +1,81 @@
 # Muhammad Irfan Muhaimin
 
-**Diploma in Computer Science** · Kolej Profesional MARA Indera Mahkota (KPMIM), Kuantan
-**Aspiring to read Computer Science at the University of Manchester** via MARA World Top University programme
+**Diploma in Computer Science** · Kolej Profesional MARA Indera Mahkota (KPMIM), Kuantan  
+**Aspiring BSc Computer Science Student** · University of Manchester (MARA IESP Programme)
 
 ---
 
 ## About Me
 
-I am a fourth-semester Computer Science diploma student with a strong interest in full-stack development, AI-powered applications, and mobile development. Alongside my studies, I serve as MPP Spiritual EXCO and actively build real-world software projects to strengthen my engineering foundation.
+I am a Computer Science diploma student at KPMIM focused on **full-stack web engineering, AI-powered applications (RAG), and Linux systems administration**. Alongside my studies, I serve as **MPP Spiritual EXCO**, run a registered food micro-enterprise, and build practical software to solve campus and local business problems.
 
-Currently holding a CGPA of 3.69, working toward 3.80+, and preparing for the MARA WTU application to continue my studies at a world-class university.
+- **Academic Standing:** CGPA 3.74 (working toward 3.80+ for the MARA IESP scholarship)
+- **Current Focus:** Cybersecurity fundamentals, Ubuntu server infrastructure, and production full-stack apps
 
 ---
 
 ## Tech Stack
 
-**Backend**
-Python · FastAPI · PostgreSQL · MySQL · Supabase · REST APIs · Laravel (PHP)
+**Backend & Databases**  
+Python · FastAPI · Laravel 12 (PHP) · PostgreSQL · MySQL · MariaDB · Supabase · REST APIs
 
-**Frontend & Mobile**
-Next.js · React · Flutter · FlutterFlow · HTML/CSS · Tailwind CSS · Alpine.js
+**Frontend & Mobile**  
+Next.js · React · Flutter · FlutterFlow · Tailwind CSS · Alpine.js · HTML/CSS
 
-**AI & Tooling**
-Claude API · Retrieval-Augmented Generation (RAG) · Git · GitHub · VS Code · Packet Tracer
-
-**Currently learning**
-Systems Fundamentals · Object Oriented Programming · Discrete Mathematics · Operating Systems
+**AI, Systems & Tooling**  
+Claude API · Retrieval-Augmented Generation (RAG) · Ubuntu Linux · Oracle VirtualBox · Cisco Packet Tracer · Git & GitHub
 
 ---
 
-## Projects
+## Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [KPMIM Companion App (Kimi)](https://github.com/irfanzamizi-prog/kpmim-companion) | AI-powered student assistant — bilingual RAG chatbot with college knowledge base, staff booking system | FastAPI · PostgreSQL · Claude API · FlutterFlow |
-| [RideFix](https://github.com/irfanzamizi-prog/ridefix) | Motorcycle service booking system — full CRUD, admin roles, IDOR protection, Swagger-documented API | Laravel 12 · PHP · MySQL · Tailwind |
-| [CiteMe](https://citeme-omega.vercel.app) | Academic citation generator supporting APA, MLA, and Harvard formats | React · Vercel |
-| [QRDrop](https://qrdrop-self-dev-proj.vercel.app) | QR code generator with file upload and shareable links | Next.js · Supabase · Vercel |
-| Vertex Integrated Technologies Network Design | Full enterprise network design for a 6-department, 118-employee company — subnetting, VLANs, ACLs | Cisco Packet Tracer |
-| Network Cabling Optimization | Minimum spanning tree solver (Kruskal's Algorithm) for infrastructure cost optimization | Python |
-| Parking Slot Reservation System | Console-based reservation system with file handling and exception management | Python |
-| Azure Sands Resort Database | Fully normalised relational database (0NF → 3NF) with complete SQL documentation | MySQL |
-| Parcel Management System | Full system analysis deliverable — DFD (3 levels), ERD, SRS, and UI prototypes | SAD · draw.io |
+| **[SedarShield](https://github.com/irfanzamizi-prog/SedarShield_MY_Fullstack_Review)** | Award-winning Malaysian digital awareness & innovation project (Silver at IMBOLDEN 2026 & SedarShield2.0 IUIC UTHM 2026) | Full-Stack Web |
+| **[KPMIM Companion App (Kimi)](https://github.com/irfanzamizi-prog/kpmim-companion)** | AI-powered student assistant featuring a bilingual RAG chatbot with a college knowledge base and staff booking system | FastAPI · PostgreSQL · Claude API · FlutterFlow |
+| **[RideFix](https://github.com/irfanzamizi-prog/ridefix)** | Motorcycle service booking platform with full CRUD, role-based access control, IDOR protection, and Swagger API docs | Laravel 12 · PHP · MySQL · Tailwind CSS |
+| **[CiteMe](https://citeme-omega.vercel.app)** | Academic citation generator supporting APA, MLA, and Harvard referencing formats | React · Vercel |
+| **[QRDrop](https://qrdrop-self-dev-proj.vercel.app)** | Instant QR code generator with cloud file uploads and shareable links | Next.js · Supabase · Vercel |
+
+<details>
+<summary><b>Academic & Systems Engineering Projects (Click to expand)</b></summary>
+<br>
+
+| Project | Description | Domain / Tools |
+|---|---|---|
+| **Enterprise Branch Server Infrastructure** | Configured BIND9 DNS, Kea DHCP, Samba file shares, and an Apache HTTPS internal portal across Ubuntu Server and Windows 11 | Ubuntu Server 24.04 · VirtualBox |
+| **Vertex Integrated Technologies Network Design** | Full enterprise network topology for a 6-department, 118-employee organization with VLSM subnetting, VLANs, and ACLs | Cisco Packet Tracer |
+| **Azure Sands Resort Database** | Fully normalized relational database (`0NF → 3NF`) with complete schema and SQL documentation | MySQL |
+| **Network Cabling Optimization** | Minimum spanning tree solver implementing Kruskal's Algorithm for infrastructure cost optimization | Python |
+| **Parcel Management System** | Complete system analysis & design deliverable including multi-level DFDs, ERD, SRS, and UI prototypes | SAD · draw.io |
+| **Parking Slot Reservation System** | Console-based reservation manager with persistent file handling and exception management | Python |
+
+</details>
 
 ---
 
 ## Academic Background
 
-**Kolej Profesional MARA Indera Mahkota** · Kuantan, Pahang, Malaysia
-Diploma in Computer Science (DCS) · Semester 4 of 5
+**Kolej Profesional MARA Indera Mahkota (KPMIM)** · Kuantan, Pahang, Malaysia  
+*Diploma in Computer Science (DCS)*
 
-Relevant coursework: Systems Fundamentals · Object Oriented Programming · Discrete Mathematics · Operating Systems
-
-**Target:** CGPA 3.80+ · IELTS Academic 6.5+ · University of Manchester (CS)
+- **Key Coursework:** Operating Systems · Systems Fundamentals · Object-Oriented Programming · Discrete Mathematics · Database Systems · System Analysis & Design · Web Programming · Algorithm Analysis & Design · Network and Data Communication
+- **Target:** CGPA 3.80+ · BSc Computer Science, University of Manchester (MARA IESP)
 
 ---
 
 ## Leadership & Activities
 
-- **MPP Spiritual EXCO** — Majlis Perwakilan Pelajar, KPMIM
-- MUN delegate — IPMA MUN, represented Mexico at UNHRC (platform-based online censorship)
-- Islamic content creator for MPP KPMIM (Ramadan educational series, event materials)
-- Silver award, Snapsavor programming contest
+- **MPP Spiritual EXCO** — Majlis Perwakilan Pelajar, KPMIM (campus welfare initiatives, student support, and Ramadan educational media)
+- **Silver Award** — SedarShield2.0, IUIC UTHM 2026
+- **Silver Award** — SedarShield, IMBOLDEN 2026 (Student Innovation Category)
+- **Silver Award** — Snapsavor, I3EC 2025
+- **Model United Nations (MUN) Delegate** — Represented Australia (UNSC — civilian protection in urban warfare) & Mexico at IPMA MUN (UNHRC — platform-based online censorship)
 
 ---
 
-## Contact
+## Connect
 
-- GitHub: [github.com/irfanzamizi-prog](https://github.com/irfanzamizi-prog)
-- Location: Kuantan, Pahang, Malaysia
-- Available for freelance collaboration via [Fastwork](https://fastwork.my) and LinkedIn
+- **GitHub:** [github.com/irfanzamizi-prog](https://github.com/irfanzamizi-prog)
+- **Location:** Kuantan, Pahang, Malaysia
+- **Collaboration:** Open to freelance web/app development via [Fastwork](https://fastwork.my)
